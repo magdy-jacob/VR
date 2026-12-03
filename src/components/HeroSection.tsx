@@ -263,12 +263,12 @@ export function HeroSection({ onOpenOrder }: HeroSectionProps) {
           <div className="pointer-events-none absolute inset-x-0 bottom-5 sm:bottom-7 z-20 mx-auto flex max-w-[1380px] items-end justify-between px-4 sm:px-6 md:px-10">
             <div className="inline-flex items-center gap-3 rounded-full border border-[#ff7a26]/25 bg-[#120805]/75 px-3.5 py-2 backdrop-blur-md">
               <span className="h-2 w-2 rounded-full bg-[#ff7a26] ember-pulse" />
-              <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-[#d5bcb0]">
+              <span className="hidden whitespace-nowrap text-[10px] font-medium uppercase tracking-[0.14em] text-[#d5bcb0] sm:inline">
                 Portrait Sequence
               </span>
               <span
                 ref={frameReadoutRef}
-                className="font-mono-tech text-[11px] font-medium text-[#ffb36b]"
+                className="font-mono-tech whitespace-nowrap text-[11px] font-medium text-[#ffb36b]"
               >
                 001 / {MAN_FRAME_COUNT}
               </span>

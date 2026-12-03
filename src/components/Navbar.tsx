@@ -11,6 +11,8 @@ const NAV_LINKS = [
   { label: 'Technology', href: '#technology' },
   { label: 'Explore', href: '#explore' },
   { label: 'Experiences', href: '#experiences' },
+  { label: '3D', href: '#viewer' },
+  { label: 'Compare', href: '#compare' },
   { label: 'About Us', href: '#about' },
 ];
 

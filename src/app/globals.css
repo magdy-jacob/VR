@@ -134,3 +134,40 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #ff7a26;
 }
+
+/* Scroll reveal (applied by <Reveal>) */
+.reveal-hidden {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+}
+.reveal-shown {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom cursor ring (applied by <MotionEffects>) */
+.cursor-ring {
+  opacity: 0;
+  scale: 0.4;
+  transition: opacity 0.2s ease, scale 0.25s ease;
+}
+.cursor-ring-on {
+  opacity: 1;
+  scale: 1;
+}
+[data-magnetic] {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-hidden,
+  .reveal-shown {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .cursor-ring {
+    display: none !important;
+  }
+}

@@ -29,5 +29,5 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
-  "exclude": ["node_modules", "10k-websites", "vite.config.ts", "src/App.tsx", "src/main.tsx"]
+  "exclude": ["node_modules", "10k-websites"]
 }
