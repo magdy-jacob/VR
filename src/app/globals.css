@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-display: var(--font-outfit), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+  --color-obsidian: #070302;
+  --color-umber: #120906;
+  --color-ember: #ff7a26;
+  --color-solar: #ffb36b;
+  --color-visor: #fff1e0;
+}
+
+@layer base {
+  :root {
+    --bg-void: #070302;
+    --bg-surface: #110805;
+    --bg-glass: rgba(19, 10, 6, 0.78);
+    --accent-ember: #ff7a26;
+    --accent-solar: #ffb36b;
+    --accent-core: #fff1e0;
+    --text-primary: #faf4ee;
+    --text-secondary: #c8afa2;
+    --text-muted: #93786a;
+  }
+
+  html {
+    background-color: var(--bg-void);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-void);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Warm amber ambient studio aura fixed behind the entire site */
+.ambient-ember-stage {
+  background:
+    radial-gradient(ellipse 68% 48% at 50% 35%, rgba(214, 84, 16, 0.16) 0%, rgba(120, 38, 6, 0.06) 45%, transparent 78%),
+    radial-gradient(circle at 18% 82%, rgba(255, 122, 38, 0.08) 0%, transparent 52%);
+}
+
+/* Seamless edge mask so studio sequence frames melt cleanly into obsidian without rectangular seams */
+.sequence-radial-mask {
+  -webkit-mask-image: radial-gradient(ellipse 84% 86% at 50% 48%, #000000 56%, rgba(0, 0, 0, 0.65) 78%, transparent 99%);
+  mask-image: radial-gradient(ellipse 84% 86% at 50% 48%, #000000 56%, rgba(0, 0, 0, 0.65) 78%, transparent 99%);
+}
+
+/* Softer panoramic mask for the lower VR 360 sequence backdrop */
+.vr-backdrop-mask {
+  -webkit-mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000000 52%, rgba(0, 0, 0, 0.58) 76%, transparent 98%);
+  mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000000 52%, rgba(0, 0, 0, 0.58) 76%, transparent 98%);
+}
+
+/* Angled trapezoid geometry for the 3-column hero bottom strip on desktop */
+@media (min-width: 1024px) {
+  .notch-card-left {
+    clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 100%, 0 100%);
+  }
+
+  .notch-card-center {
+    clip-path: polygon(28px 0, calc(100% - 28px) 0, 100% 100%, 0 100%);
+  }
+
+  .notch-card-right {
+    clip-path: polygon(28px 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+/* Subtle ember glow animation for active visor badges */
+@keyframes emberPulse {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.ember-pulse {
+  animation: emberPulse 4.5s ease-in-out -1.5s infinite;
+}
+
+/* Touch accessibility target sizing */
+@media (pointer: coarse) {
+  .touch-target-btn {
+    min-height: 44px;
+  }
+}
+
+/* Reduced motion honors accessibility immediately */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .ember-pulse {
+    animation: none !important;
+  }
+}
+
+/* Custom warm obsidian-amber scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070302;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #361c10;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7a26;
+}

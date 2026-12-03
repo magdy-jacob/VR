@@ -1,0 +1,3 @@
+module.exports=[89221,a=>{"use strict";a.i(7997),a.i(99475),a.i(12714),a.i(50227);var b=a.i(52425);let c={alt:"MetaLeaf — Prism VR Spatial Computing",contentType:"image/png",size:{width:1200,height:630}};a.s(["default",0,async function(a){let{__metadata_id__:d,...e}=await a.params,f=(0,b.fillMetadataSegment)("/",e,"opengraph-image",!1);return[function(a){let b={alt:a.alt,type:a.contentType||"image/png",url:f+"?6922c485c601fa44"},{size:c}=a;return c&&(b.width=c.width,b.height=c.height),b}(c)]}],89221)},12714,(a,b,c)=>{b.exports=a.x("node:fs/promises",()=>require("node:fs/promises"))},50227,(a,b,c)=>{b.exports=a.x("node:path",()=>require("node:path"))},8858,function(a){a.n(a.i(89221))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0_z-9h39s2y_a._.js.map

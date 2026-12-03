@@ -1,0 +1,6 @@
+{
+  "name": "MetaLeaf — Prism VR",
+  "description": "Next-generation standalone spatial computing and VR hardware showcase in pure dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
