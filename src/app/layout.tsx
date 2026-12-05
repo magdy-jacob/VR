@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3005'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://vrproject-mocha.vercel.app'),
   title: 'MetaLeaf — Prism VR Spatial Computing',
   description:
     'Scroll-driven spatial computing showcase for MetaLeaf Prism VR. Dual 4K micro-OLED optics wrapped in obsidian and molten amber.',
